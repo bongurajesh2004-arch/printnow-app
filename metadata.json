@@ -1,0 +1,6 @@
+{
+  "name": "PrintNow",
+  "description": "On-demand document printing with options customization, Razorpay/COD payments, and next-day delivery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
